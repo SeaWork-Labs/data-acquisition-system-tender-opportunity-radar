@@ -1,0 +1,19 @@
+display_name: "数据采集系统招投标商机雷达"
+display_name_en: "Data Acquisition System Tender Opportunity Radar"
+short_description: "发现数据采集系统、采集平台与数据接入服务招投标线索，核验采集范围与验收口径"
+description: "查询各级政务与行业主管部门、公用事业单位、能源与水务燃气热力企业、工业与制造企业、医疗机构、园区及国有企业采购数据采集系统、数据采集平台与数据接入服务的招标、中标及采购意向公告，覆盖多源数据采集、采集任务调度、采集协议与接口适配、边缘采集网关与采集器管理、实时与批量采集、采集点位配置、断点续传与本地缓存、时间同步、数据上传与推送、与业务系统和数据平台对接、采集质量监控与异常告警、系统集成、采集运维与升级；采集对象与点位数量、协议种类、采集频率与时延、数据质量口径、部署形态、安全隔离方式、建设周期与验收标准以公告及采购文件原文为准，不预设配置。默认全国近30个自然日第1页，分析默认近6个月有限样本。区分采集系统建设与软件开发、采集服务与数据接入运营、运维与升级三类；数据治理平台、异构数据同步、大数据平台与数据中台、物联网平台、传感器与仪表及采集器纯硬件、视频监控、SCADA组态与工业控制、数据标注、统计数据填报系统不自动纳入。不评价采集精度与厂商排名，不索取点位台账与控制参数。"
+default_prompt: "使用 $data-acquisition-system-tender-opportunity-radar 查找数据采集系统、数据采集平台与数据接入服务招投标商机，并依据公告核验采集对象与点位数量、协议种类、采集频率与时延、数据质量口径、部署形态、安全隔离方式及验收标准。"
+examples_zh:
+  - "查全国近30天数据采集系统采购公告，先看第1页。"
+  - "核验这份招标是否明确写出采集对象与点位数量、协议种类、采集频率与时延、数据质量口径、部署形态、安全隔离方式及验收标准。"
+  - "分析近6个月数据采集系统招投标公告的地区分布，区分采集系统建设、采集服务与数据接入运营、运维与升级，说明样本范围与限制。"
+examples_en:
+  - "Find data acquisition system procurement notices nationwide from the last 30 days and show the first page."
+  - "Verify whether this tender states acquisition targets and point counts, protocol types, frequency and latency, data quality metrics, deployment, security isolation and acceptance criteria."
+  - "Analyze the regional distribution of data acquisition system tenders over the last six months, separating system build, acquisition and data access services, and maintenance, and state the sample limits."
+interface:
+  display_name: "数据采集系统招投标商机雷达"
+  short_description: "发现数据采集系统、采集平台与数据接入服务招投标线索，核验采集范围与验收口径"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $data-acquisition-system-tender-opportunity-radar 查找并核验数据采集系统招投标商机。"
